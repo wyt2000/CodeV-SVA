@@ -70,7 +70,7 @@ We evaluated the CodeV-SVA series on [FVEval](https://huggingface.co/datasets/wy
 | Kimi-K2.7-Code-1T-A32B |    49.6        |     <u>86.4</u>  |    90.0     |
 | GLM-4.6V-106B-A12B     |    26.1        |     66.3         |    76.0     |
 |                        |                |                  |             |
-| Qwen3.5-8B             |    16.5        |     65.2         |    70.0     |
+| Qwen3.5-9B             |    16.5        |     65.2         |    70.0     |
 | Qwen3.5-27B            |    25.4        |     68.3         |    74.0     |
 |                        |                |                  |             |
 | CodeV-SVA-VL-9B        |    51.9        |     79.4         |    82.0     |
